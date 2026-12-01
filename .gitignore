@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/dry_bean_cache.csv
+data/Dry_Bean_Dataset.*
+report/report.html
+submission/
+*.zip

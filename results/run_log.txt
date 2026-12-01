@@ -1,0 +1,24 @@
+train (10888, 16), test (2723, 16)
+                         model  max_features  bootstrap  n_trees  test_acc  macro_f1   oob_acc  train_time_s  wall_time_s
+0  Single Decision Tree (ours)            16      False        1  0.895703  0.912215       NaN      1.703125     1.703125
+1               Bagging (ours)            16       True       50  0.917371  0.929961  0.922667     95.328125    25.715847
+2         Random Forest (ours)             4       True       50  0.919941  0.933118  0.922759     29.312500     8.918704
+3      Random Forest (sklearn)             4       True       50  0.921410  0.933499  0.922851      4.046875     1.434347
+   max_features  test_acc  macro_f1   oob_acc  train_time_s  wall_time_s  mean_depth  mean_nodes  internal_nodes  fallback_nodes  mean_tree_acc  std_tree_acc  mean_pairwise_agreement  mean_pairwise_error_corr
+0             1  0.917738  0.930274  0.918075     21.593750     8.887622       24.50     1768.88           44197               3       0.869923      0.007114                 0.858097                  0.423308
+1             4  0.919941  0.933118  0.922759     29.312500     8.918704       24.18     1171.32           29258               0       0.883922      0.004569                 0.883747                  0.482381
+2             8  0.920308  0.932800  0.923586     49.718750    14.264435       24.36     1034.40           25835               0       0.887242      0.004011                 0.889929                  0.499204
+3            16  0.917371  0.929961  0.922667     95.328125    25.715847       24.44      950.40           23735               0       0.889379      0.003936                 0.895666                  0.519521
+{
+ "N": 10888,
+ "oob_theory_finite": 0.3678625467224822,
+ "inbag_theory_finite": 0.6321374532775178,
+ "e_inv": 0.36787944117144233,
+ "unique_in_bootstrap_empirical": 0.631998530492285,
+ "empirical_mean": 0.3680014695077149,
+ "empirical_std": 0.003185234243192891,
+ "empirical_min": 0.3606722997795738,
+ "empirical_max": 0.3747244673034533,
+ "n_trees": 200
+}
+total runtime 170.4s
